@@ -1,6 +1,8 @@
 # edda
 
-New edition and translation of the Poetic Edda along with a few additional poems and spells collected from other sources, including texts in Old Saxon, Old High German and Old English. The original poetry is edited from the surviving manuscript witnesses, then translated in a word-for-word style, with close attention paid to internal consistency and the specialized senses of words. Proper nouns and cultural terms are rendered in their Anglish equivalents.
+NOTE: No AI-generated text has been used in the production of this work.
+
+A new edition and translation of the Poetic Edda along with a few additional poems and spells collected from other sources, including texts in Old Saxon, Old High German, and Old English. The original poetry is edited from the surviving manuscript witnesses, then translated faithfully, with close attention paid to internal consistency and the specialized senses of words. Proper nouns and cultural terms are rendered in their Anglish equivalents. Notes deal with philological difficulties and religious and cultural concepts.
 
 ## Download
 
